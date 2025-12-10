@@ -57,16 +57,7 @@ const Dashboard = () => {
                     <span className="px-1.5 py-0.5 rounded text-[10px] bg-white/10 text-zinc-400 font-mono">BETA</span>
                 </div>
                 <div className="flex items-center gap-4">
-                    <div className="hidden md:flex items-center gap-2 text-xs text-zinc-500 font-mono">
-                        <span>STATUS:</span>
-                        <span className="flex items-center gap-1.5 text-green-500">
-                            <span className="relative flex h-2 w-2">
-                                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
-                                <span className="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
-                            </span>
-                            OPERATIONAL
-                        </span>
-                    </div>
+
                     <div className="w-8 h-8 rounded-full bg-gradient-to-tr from-zinc-700 to-zinc-800 border border-white/10" />
                 </div>
             </nav>
